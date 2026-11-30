@@ -560,6 +560,7 @@ dependencies = [
     { name = "matplotlib" },
     { name = "pylatexenc" },
     { name = "qiskit" },
+    { name = "qiskit-aer" },
     { name = "sympy" },
 ]
 
@@ -569,6 +570,7 @@ requires-dist = [
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "pylatexenc", specifier = ">=2.11" },
     { name = "qiskit", specifier = ">=2.6.2" },
+    { name = "qiskit-aer", specifier = ">=0.18.4" },
     { name = "sympy", specifier = ">=1.14.0" },
 ]
 
@@ -1684,6 +1686,35 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/a7/e9/978b3421a992341043aa3d91473da0662dd6201a060bb3100e63aab6531f/qiskit-2.6.2-cp310-abi3-manylinux_2_28_s390x.whl", hash = "sha256:7a6f2df167ed47b93cc3a72fbb4072ea873abff3f63941cbd884d0b227b83190", size = 11935819, upload-time = "2026-11-05T13:47:41.786Z" },
     { url = "https://files.pythonhosted.org/packages/49/08/db2ff7cd24c4a14bb035c4cbbf332ab0abc27330a8fb33d1a64da9d01409/qiskit-2.6.2-cp310-abi3-manylinux_2_28_x86_64.whl", hash = "sha256:e8578003e39facf72289fafae1542e38646e5cae7c93665f004046efa5797669", size = 9513711, upload-time = "2026-11-05T13:45:52.926Z" },
     { url = "https://files.pythonhosted.org/packages/ba/9e/d7270337859e1b9f950d011cd10b4a5ab726e5d22f29293fd97048f85958/qiskit-2.6.2-cp310-abi3-win_amd64.whl", hash = "sha256:b8e20c86399c916e0e0b515c4cb5d22721a851b97c536b2f7e2afa1ee1931590", size = 9285015, upload-time = "2026-11-05T13:45:55.653Z" },
+]
+
+[[package]]
+name = "qiskit-aer"
+version = "0.18.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+    { name = "psutil" },
+    { name = "python-dateutil" },
+    { name = "qiskit" },
+    { name = "scipy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/4a/e2/caa8bfeeb1fae850592b5a09c3fc73fc15943f6091d69a1de98c7df8b114/qiskit_aer-0.18.4.tar.gz", hash = "sha256:f3b9e5c6ac3057a845448330c96d5cac9b93ad4048bc44c14d87ae6db31e9839", size = 6555019, upload-time = "2026-11-17T04:15:24.243Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/48/0a/871f80ca93e0688b9dbebdc81be466baecdcbf281bd61ceaff83e369eca4/qiskit_aer-0.18.4-cp314-cp314-macosx_10_15_x86_64.whl", hash = "sha256:7f6fb8d853ecfb4e4f9fe15595c0f52b0bdb0614678d3826b400c4f56374e4de", size = 2378940, upload-time = "2026-11-17T04:14:29.158Z" },
+    { url = "https://files.pythonhosted.org/packages/63/60/670ab0baeb1af29a3585c3d85517d1a1c850d7b2c45b18d6adc746886162/qiskit_aer-0.18.4-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:dab8d7d32fd2f910bdd34ce0fdfd8c3e3a3afa7afac627e601c9d1230df0bc84", size = 2119907, upload-time = "2026-11-17T04:14:30.768Z" },
+    { url = "https://files.pythonhosted.org/packages/b4/e1/971a51c93dcfba31088e86d0a40a5e59fb3af8ae9a487a7bf906e9acb5a3/qiskit_aer-0.18.4-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9a03193e51781afdf742f0a68b96b222de5180081cad9cbfbd3803332e033168", size = 7006026, upload-time = "2026-11-17T04:14:32.422Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/27/f2692e1263a352a9f995fd2d2602b6bcde95356827244640b7508d72d204/qiskit_aer-0.18.4-cp314-cp314-manylinux_2_27_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:d7abc23fca21b8683f321ebaf127da039571729d9af8ff5a447667e2a101b66b", size = 10611453, upload-time = "2026-11-17T05:23:51.802Z" },
+    { url = "https://files.pythonhosted.org/packages/de/d7/fc5c8b78d4ace2c8cac5e7fbe3e4c3699cd0e91025f283a5567d331139c8/qiskit_aer-0.18.4-cp314-cp314-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:9d1f8620cc807efcaff377a616825cd1710b13151d76946d5d2f509975115134", size = 8480983, upload-time = "2026-11-17T07:22:49.409Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/c6/c7731012002b9a407d93ee6ccedfdc904bc16c424fa58d423704d1b048b5/qiskit_aer-0.18.4-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a628f7440cab85af520fb83e96810e19da97d06235008e08b8f9691c734dd432", size = 14223068, upload-time = "2026-11-17T04:14:34.568Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/cc/1b37b528ca8e34564b10363da2b51dd2c0f1b7197249d3336e96afac991d/qiskit_aer-0.18.4-cp314-cp314-win_amd64.whl", hash = "sha256:4f184c395b0064ce9cc637c15d84c2af5029b1e1cf761211ce829019c716a884", size = 10006119, upload-time = "2026-11-17T04:14:36.743Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/db/dd9fd2bacdcf0c2e1e39ed102ad4d2a12bf8f902d7cab87614a679bd6daf/qiskit_aer-0.18.4-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:4d588963b51a141f23e92057a443af17f78292ca0a0ea381235a85fbb5ef5d97", size = 2378947, upload-time = "2026-11-17T04:14:38.679Z" },
+    { url = "https://files.pythonhosted.org/packages/8f/2d/38f1bc9462d9e98506d701acd25c2ddbb69d1cc77bf5b763f0796a5fc4e6/qiskit_aer-0.18.4-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:212d8056d0a687e2ae52f75cbf5c9d67b55ff02d1f88a389f28bd1c9011463a3", size = 2119897, upload-time = "2026-11-17T04:14:40.228Z" },
+    { url = "https://files.pythonhosted.org/packages/87/a5/9ce952928f4136130de0f5445ad0052acb1264f96cfccd88ac684f79283f/qiskit_aer-0.18.4-cp315-cp315-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7dff4e87b1faaa534419270ed9f44ef475e84c9e69a0da9d61921545ed360113", size = 7006028, upload-time = "2026-11-17T04:14:41.784Z" },
+    { url = "https://files.pythonhosted.org/packages/72/cd/064040535956b90f5445374ca10ff3fbb00cd82abb4714e43b58c43b8937/qiskit_aer-0.18.4-cp315-cp315-manylinux_2_27_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:c88e46f520292aa95b41eb02f3001e4b1c40ceee376df8b1feec12c4718a47b6", size = 10611448, upload-time = "2026-11-17T05:23:54.415Z" },
+    { url = "https://files.pythonhosted.org/packages/8d/5a/7e4f156007029ad5a0d6e05a5aac0810e39afab51761335ad998c50a9ade/qiskit_aer-0.18.4-cp315-cp315-manylinux_2_27_s390x.manylinux_2_28_s390x.whl", hash = "sha256:07b04c7c0924e8bfd14d90a42e76592e24d2353399aa0971c7ce248e229905c0", size = 8480973, upload-time = "2026-11-17T07:22:51.518Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/8d/742a0962666c60912cdc0125ef7c1502bd4a44494301dc18161b03341688/qiskit_aer-0.18.4-cp315-cp315-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d633328268a5390bfd5dcedb496960368759873b7493b953b1e1e0e371e7967e", size = 14223072, upload-time = "2026-11-17T04:14:43.823Z" },
+    { url = "https://files.pythonhosted.org/packages/84/6a/2bc6a90da97b6129587fa1c6b504832a0551c931ec6a73703d32fe7bc5a3/qiskit_aer-0.18.4-cp315-cp315-win_amd64.whl", hash = "sha256:e829ac2ffe865527618a593c3b74a79515c9a133171d8184dc34ebbbbe5ff389", size = 10006078, upload-time = "2026-11-17T04:14:45.949Z" },
 ]
 
 [[package]]
